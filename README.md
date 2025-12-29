@@ -1,4 +1,4 @@
-\# Data Visualization \& Analytics Project
+# Data Visualization \& Analytics Project
 
 
 
@@ -10,7 +10,7 @@ The project focuses on transforming data into meaningful insights through intera
 
 
 
-\## Tools \& Technologies
+## Tools \& Technologies
 
 Power BI
 
@@ -22,11 +22,11 @@ Data visualization
 
 
 
-\## Files
+## Files
 
-\- dashboard.pbix – Power BI dashboard
+- visualization.pbix – Power BI dashboard
 
-\- project-file.rmp – Supporting project file
+- project-file.rmp – rapid miner file
 
 
 
