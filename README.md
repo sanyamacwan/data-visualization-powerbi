@@ -30,7 +30,7 @@ Data visualization
 
 
 
-\## Academic Context
+## Academic Context
 
 This project was completed as part of my academic studies.
 
